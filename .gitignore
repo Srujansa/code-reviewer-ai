@@ -1,0 +1,23 @@
+# .gitignore
+# ----------------------------------------------------------------------------
+# Files/folders that should never be committed to version control.
+# ----------------------------------------------------------------------------
+
+# Secrets - contains your real NVIDIA_API_KEY, must never be pushed to GitHub
+.env
+
+# Python bytecode / cache
+__pycache__/
+*.pyc
+
+# Virtual environment folder (created when you run "python -m venv venv")
+venv/
+.venv/
+
+# Generated review reports (these are created fresh every run)
+reports/
+*.review.md
+
+# OS/editor junk files
+.DS_Store
+.vscode/

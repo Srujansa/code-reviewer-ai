@@ -1,0 +1,17 @@
+# requirements.txt
+# ----------------------------------------------------------------------------
+# Python dependencies for the AI Code Review CLI Tool.
+# Install with:  pip install -r requirements.txt
+# ----------------------------------------------------------------------------
+
+# Official OpenAI Python SDK.
+# NVIDIA NIM exposes an OpenAI-compatible /v1/chat/completions endpoint,
+# so we reuse this well-tested client instead of writing raw HTTP calls.
+openai>=1.30.0
+
+# For loading the NVIDIA_API_KEY (and other settings) from a local .env file
+# instead of hardcoding secrets in source code.
+python-dotenv>=1.0.1
+
+# Nicely formatted / colored terminal output (progress messages, summaries).
+rich>=13.7.1
